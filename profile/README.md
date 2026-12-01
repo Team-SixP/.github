@@ -1,4 +1,4 @@
-# ⚡ PowerCare NG
+# PowerCare NG
 
 **Electrical fault reporting and maintenance for properties in Nigeria.**
 
